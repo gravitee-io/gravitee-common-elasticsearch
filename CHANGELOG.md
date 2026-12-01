@@ -1,3 +1,10 @@
+## [7.7.1](https://github.com/gravitee-io/gravitee-common-elasticsearch/compare/7.7.0...7.7.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **client:** use jakarta.annotation.PostConstruct, ignored as javax by Spring 7 ([cefa6a5](https://github.com/gravitee-io/gravitee-common-elasticsearch/commit/cefa6a538f68ee79ed7c54f4ed090a467be5cde3))
+
 # [7.7.0](https://github.com/gravitee-io/gravitee-common-elasticsearch/compare/7.6.0...7.7.0) (2026-11-25)
 
 
